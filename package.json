@@ -1,0 +1,17 @@
+{
+  "name": "y-webrtc-signaling-server",
+  "version": "1.0.0",
+  "description": "Production-grade y-webrtc compatible WebSocket signaling server with Prometheus metrics, health endpoint, and structured JSON logging.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "repository": "https://github.com/baditaflorin/signaling-server",
+  "license": "MIT"
+}
